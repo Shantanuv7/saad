@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+<h2>Array Program</h2>
+
+<form method="post">
+
+Enter Values :
+<input type="text" name="val">
+
+<br><br>
+
+<input type="submit">
+
+</form>
+
+<?php
+
+if($_POST)
+{
+    $arr = explode(",", $_POST['val']);
+
+    echo "<h3>Values</h3>";
+
+    foreach($arr as $a)
+    {
+        echo $a . "<br>";
+    }
+}
+
+?>
+
+</body>
+
+</html>

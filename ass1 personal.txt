@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Personal Details</title>
+</head>
+
+<body>
+
+    <h1>Personal Details</h1>
+
+    <b>Name :</b> Shantanu <br><br>
+
+    <strong>Course :</strong> Computer Engineering <br><br>
+
+    <i>College :</i> Your College Name <br><br>
+
+    <u>Roll No :</u> 21
+
+</body>
+
+</html>

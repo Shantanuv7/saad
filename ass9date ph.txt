@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>PHP Date and Time</title>
+</head>
+
+<body>
+
+    <h1>
+        <?php
+            echo "Welcome Shantanu";
+        ?>
+    </h1>
+
+    <h2>
+        Date :
+        <?php
+            echo date("d-m-Y");
+        ?>
+    </h2>
+
+    <h2>
+        Time :
+        <?php
+            echo date("h:i:s A");
+        ?>
+    </h2>
+
+</body>
+
+</html>

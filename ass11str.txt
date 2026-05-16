@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>String Operations</title>
+</head>
+
+<body>
+
+    <h2>String Manipulation</h2>
+
+    <form method="post">
+
+        Enter String :
+        <input type="text" name="str">
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <?php
+
+        if($_POST)
+        {
+            $str = $_POST['str'];
+
+            echo "<h3>Results</h3>";
+
+            // Length
+            echo "Length : " . strlen($str) . "<br>";
+
+            // Reverse
+            echo "Reverse : " . strrev($str) . "<br>";
+
+            // Substring
+            echo "Substring : " . substr($str,0,5);
+        }
+
+    ?>
+
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Bootstrap Page</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+</head>
+
+<body class="bg-light">
+
+    <div class="container text-center mt-5">
+
+        <h1 class="text-primary">
+            My Bootstrap Page
+        </h1>
+
+        <p class="lead">
+            Responsive Webpage using Bootstrap
+        </p>
+
+        <button class="btn btn-success">
+            Click Here
+        </button>
+
+    </div>
+
+    <!-- Grid System -->
+    <div class="container mt-5">
+
+        <div class="row">
+
+            <div class="col-md-4">
+
+                <div class="card p-3">
+
+                    <h3>HTML</h3>
+
+                    <p>Webpage Structure</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card p-3">
+
+                    <h3>CSS</h3>
+
+                    <p>Webpage Styling</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card p-3">
+
+                    <h3>Bootstrap</h3>
+
+                    <p>Responsive Design</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

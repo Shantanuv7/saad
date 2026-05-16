@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Calculator</title>
+
+</head>
+
+<body>
+
+    <h2>Simple Calculator</h2>
+
+    <input type="number" id="a" placeholder="First Number">
+    <br><br>
+
+    <input type="number" id="b" placeholder="Second Number">
+    <br><br>
+
+    <button onclick="cal('+')">+</button>
+
+    <button onclick="cal('-')">-</button>
+
+    <button onclick="cal('*')">*</button>
+
+    <button onclick="cal('/')">/</button>
+
+    <h3 id="ans"></h3>
+
+    <script>
+
+        function cal(op)
+        {
+            let a = Number(document.getElementById("a").value);
+
+            let b = Number(document.getElementById("b").value);
+
+            let result;
+
+            switch(op)
+            {
+                case '+':
+                    result = a + b;
+                    break;
+
+                case '-':
+                    result = a - b;
+                    break;
+
+                case '*':
+                    result = a * b;
+                    break;
+
+                case '/':
+                    result = a / b;
+                    break;
+            }
+
+            document.getElementById("ans").innerHTML = result;
+        }
+
+    </script>
+
+</body>
+
+</html>
